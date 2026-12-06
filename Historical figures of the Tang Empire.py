@@ -1,7 +1,5 @@
 
-import tkinter as tk
 
-def check_person(): 
 
 gg="李世民"    #年龄
 j8="你好，请你输入你的名字"  #欢迎语
